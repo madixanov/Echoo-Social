@@ -1,0 +1,16 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00C2FF"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="64" height="64" rx="14" fill="#070A12"/>
+
+  <!-- minimal E / echo -->
+  <path d="M20 18C20 14 24 12 28 12C34 12 38 16 38 20C38 24 34 28 28 28H24V34H34V40H24V46"
+        stroke="url(#grad)" stroke-width="4" stroke-linecap="round"/>
+
+  <circle cx="42" cy="42" r="2.5" fill="url(#grad)"/>
+</svg>
